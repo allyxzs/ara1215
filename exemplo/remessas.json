@@ -1,0 +1,59 @@
+{
+    "shipments": [
+        {
+            "capacityKg": 10000,
+            "cost": 3150,
+            "deadlineH": 10,
+            "destination": "Porto Leste",
+            "durationH": 12.5,
+            "id": "SHP-001",
+            "kg": 8200,
+            "km": 420,
+            "origin": "Hub Norte"
+        },
+        {
+            "capacityKg": 8000,
+            "cost": 1860,
+            "deadlineH": 8,
+            "destination": "Vale Sul",
+            "durationH": 9.2,
+            "id": "SHP-002",
+            "kg": 4600,
+            "km": 310,
+            "origin": "CD Central"
+        },
+        {
+            "capacityKg": 4000,
+            "cost": 990,
+            "deadlineH": 6,
+            "destination": "Serra Alta",
+            "durationH": 5.6,
+            "id": "SHP-003",
+            "kg": 3900,
+            "km": 180,
+            "origin": "Hub Norte"
+        },
+        {
+            "capacityKg": 12000,
+            "cost": 1560,
+            "deadlineH": 9,
+            "destination": "Capital",
+            "durationH": 6.8,
+            "id": "SHP-004",
+            "kg": 7200,
+            "km": 260,
+            "origin": "Porto Leste"
+        },
+        {
+            "capacityKg": 6000,
+            "cost": 380,
+            "deadlineH": 4,
+            "destination": "Litoral",
+            "durationH": 2.4,
+            "id": "SHP-005",
+            "kg": 1200,
+            "km": 95,
+            "origin": "CD Central"
+        }
+    ]
+}
